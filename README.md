@@ -1,7 +1,7 @@
 VeganMelb
 =========
 
-Source code for https://veganmelbourne.com.au
+Source code for https://veganmelbourne.com.au (rip, now decommissioned)
 
 ## Adding new data
 
